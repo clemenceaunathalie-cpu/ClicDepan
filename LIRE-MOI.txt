@@ -1,0 +1,17 @@
+CLICDEPAN — KIT RAILWAY
+
+Ce kit publie une démonstration du site. Les demandes et messages restent dans le navigateur où ils sont créés. Ils ne sont pas transmis à un responsable distant. Aucun paiement ni numéro de téléphone n’est collecté.
+
+1. Sur GitHub, crée un dépôt nommé ClicDepan.
+2. Dans ce dossier, sélectionne les trois fichiers package.json, server.js et LIRE-MOI.txt.
+3. Sur la page du dépôt, choisis Add file > Upload files, puis dépose ces trois fichiers.
+4. Clique sur Commit changes.
+5. Sur https://railway.com/new, choisis Deploy from GitHub Repo et sélectionne ClicDepan.
+6. Après le déploiement, dans les réglages du service, choisis Networking > Public Networking > Generate Domain.
+
+Le lien Railway ouvre la démo. Le lien « Espace responsable de démo » permet de tester les échanges dans le même navigateur.
+
+Pour une activité réelle, il reste à préparer une messagerie partagée entre appareils, un espace responsable privé, la gestion des données personnelles et les paiements. Ne saisis pas de vraies données dans la démo.
+
+Le projet local complet reste dans le dossier atelier-numerique. Le tarif de cette démo est fixé à 4 €.
+La photo de profil est intégrée au site dans server.js. Le fichier PNG séparé est disponible pour vos autres usages.
